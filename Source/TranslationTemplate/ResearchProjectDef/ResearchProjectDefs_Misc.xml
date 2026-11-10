@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Meat Cut Charts -->
+  <MeatCutCharts.label>Meat Cut Charts</MeatCutCharts.label>
+  <!-- EN: Learn how to butcher animals efficiently. Meat amount increased by 12.5%. -->
+  <MeatCutCharts.description>Learn how to butcher animals efficiently. Meat amount increased by 12.5%.</MeatCutCharts.description>
+  <!-- EN: psychology -->
+  <Psychology.label>psychology</Psychology.label>
+  <!-- EN: Negotiation ability increased by 7.5%. This affects the speed of prisoner recruitment, impact on faction relations when giving gifts, and the outcome of peace talks. -->
+  <Psychology.description>Negotiation ability increased by 7.5%. This affects the speed of prisoner recruitment, impact on faction relations when giving gifts, and the outcome of peace talks.</Psychology.description>
+</LanguageData>

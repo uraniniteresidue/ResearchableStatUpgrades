@@ -1,28 +1,12 @@
-# [Researchable Stat Upgrades (Continued)]()
+# [Researchable Stat Upgrades (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3585148922)
 
-![Image](https://i.postimg.cc/1X4HT06h/Info.png)
+![Image](https://img.litet.net/logos/Info.png)
 
 Update of Spdskatr,firefoxpdm,Mlie,kd8lvts mod https://steamcommunity.com/sharedfiles/filedetails/?id=2597460077
 
-![Image](https://i.postimg.cc/8csH3dWV/Notice.png)
+![Image](https://img.litet.net/logos/Notice.png)
 	
-![Image](https://i.postimg.cc/hvhrw8xB/Original-Description.png)
-
-# Announcement: 1.6 and the future of my projects
-
-As y'all know, I haven't had a ton of time or motivation to work on my mods. Math is a mess of my fixes on top of Duck's old code, RSU:R has always been pretty janky, and No Caves... well NC is fine, actually. No real complaints there.
-
-## **As of 1.6, I'm dropping active support for my mods.**
-
-
-This is mostly a time thing; life is busy around here, and while I'm at least able to hop on my PC and play games semi-regularly, I just don't have the gusto to dig in to buggy messes like I used to haha.
-
-I give full permission to anyone brave enough to pick up where I left off to do so - in fact, if you need me to explain anything in the code, just poke me on Discord and I'll do my best.
-
-Maybe one day in the future I'll completely rewrite Math from the ground up, but RSU:R is a nightmare to work on, having now gone through four maintainers, by my count. No Caves, at least, should work in any version, regardless of base-game changes, unless Ludeon decide to completely refactor map generation.
-
-Thanks for using my jank all this time, y'all! I appreciate your endless patience with me, and I apologize for not paying it back in the end 3
--Kd
+![Image](https://img.litet.net/logos/OriginalDescription.png)
 
 ## Reupload/Rewrite of SS Researchable Stat Upgrades for 1.4
 
@@ -88,7 +72,7 @@ Meat Cut Charts: (Courtesy of KingSihv) more meat yield per animal
 4. Where would it go in the research tree?
 5. That tree is getting rather full, which means short but sweet researches probably have a higher chance of getting in!
 
-![Image](https://i.postimg.cc/x8qR7GH9/Reporting-Issues.png)
+![Image](https://img.litet.net/logos/ReportingIssues.png)
 
 
 
@@ -100,4 +84,6 @@ Meat Cut Charts: (Courtesy of KingSihv) more meat yield per animal
 -  If you have the solution for a problem, please post it to the GitHub repository.
 -  Use [RimSort](https://github.com/RimSort/RimSort/releases/latest) to sort your mods
 
+ 
 
+[![Image](https://img.shields.io/github/v/release/emipa606/ResearchableStatUpgrades?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3585148922) | researchable stats, stat upgrades

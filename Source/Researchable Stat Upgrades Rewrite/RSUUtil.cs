@@ -22,55 +22,64 @@ public static class RSUUtil
     public static WorldComponent_RepeatableResearchManager RepeatableResearchManager =>
         Find.World.GetComponent<WorldComponent_RepeatableResearchManager>();
 
-    private static bool IsInst(this Type t, Type a)
+    extension(Type t)
     {
-        return t.IsSubclassOf(a) || t == a;
-    }
-
-    public static bool IsInst(this Type t, params Type[] types)
-    {
-        return t != null && types.Any(t.IsInst);
-    }
-
-    private static ResearchMod GetResearchMod(this ResearchProjectDef def, Type type)
-    {
-        var list = (List<ResearchMod>)researchModsField.GetValue(def);
-        return list?.Find(m => m.GetType().IsInst(type));
-    }
-
-    private static T GetResearchMod<T>(this ResearchProjectDef def) where T : ResearchMod
-    {
-        return (T)def.GetResearchMod(typeof(T));
-    }
-
-    public static bool IsRepeatableResearch(this ResearchProjectDef def)
-    {
-        return def.GetResearchMod<ResearchMod_Repeatable>() != null;
-    }
-
-    public static void LoadAndEditField(this FieldInfo fieldInfo, string value, object instance)
-    {
-        var value2 = fieldInfo.Parse(value);
-        fieldInfo.SetValue(instance, value2);
-    }
-
-    public static object Parse(this FieldInfo fieldInfo, string value)
-    {
-        object result;
-        try
+        private bool IsInst(Type a)
         {
-            var obj = fieldInfo.FieldType.IsSubclassOf(typeof(Def))
-                ? GenDefDatabase.GetDef(fieldInfo.FieldType, value)
-                : ParseHelper.FromString(value, fieldInfo.FieldType);
-
-            result = obj;
-        }
-        catch (Exception ex)
-        {
-            var str = "Researchable Stat Upgrades :: Exception parsing string: ";
-            throw new Exception(str + ex);
+            return t.IsSubclassOf(a) || t == a;
         }
 
-        return result;
+        public bool IsInst(params Type[] types)
+        {
+            return t != null && types.Any(t.IsInst);
+        }
+    }
+
+    extension(ResearchProjectDef def)
+    {
+        private ResearchMod GetResearchMod(Type type)
+        {
+            var list = (List<ResearchMod>)researchModsField.GetValue(def);
+            return list?.Find(m => m.GetType().IsInst(type));
+        }
+
+        private T GetResearchMod<T>() where T : ResearchMod
+        {
+            return (T)def.GetResearchMod(typeof(T));
+        }
+
+        public bool IsRepeatableResearch()
+        {
+            return def.GetResearchMod<ResearchMod_Repeatable>() != null;
+        }
+    }
+
+    extension(FieldInfo fieldInfo)
+    {
+        public void LoadAndEditField(string value, object instance)
+        {
+            var value2 = fieldInfo.Parse(value);
+            fieldInfo.SetValue(instance, value2);
+        }
+
+        public object Parse(string value)
+        {
+            object result;
+            try
+            {
+                var obj = fieldInfo.FieldType.IsSubclassOf(typeof(Def))
+                    ? GenDefDatabase.GetDef(fieldInfo.FieldType, value)
+                    : ParseHelper.FromString(value, fieldInfo.FieldType);
+
+                result = obj;
+            }
+            catch (Exception ex)
+            {
+                var str = "Researchable Stat Upgrades :: Exception parsing string: ";
+                throw new Exception(str + ex);
+            }
+
+            return result;
+        }
     }
 }

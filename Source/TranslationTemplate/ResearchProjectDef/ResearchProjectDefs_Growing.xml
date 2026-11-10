@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Efficient Farming I -->
+  <AdvGrowingI.label>Efficient Farming I</AdvGrowingI.label>
+  <!-- EN: Plant work speed increased by 5%. -->
+  <AdvGrowingI.description>Plant work speed increased by 5%.</AdvGrowingI.description>
+  <!-- EN: Efficient Farming II -->
+  <AdvGrowingII.label>Efficient Farming II</AdvGrowingII.label>
+  <!-- EN: Plant work speed increased by a further 7.5%. -->
+  <AdvGrowingII.description>Plant work speed increased by a further 7.5%.</AdvGrowingII.description>
+  <!-- EN: Efficient Farming III -->
+  <AdvGrowingIII.label>Efficient Farming III</AdvGrowingIII.label>
+  <!-- EN: Plant work speed increased by a further 7.5%, and harvest yield chance increased by 2.5%. -->
+  <AdvGrowingIII.description>Plant work speed increased by a further 7.5%, and harvest yield chance increased by 2.5%.</AdvGrowingIII.description>
+  <!-- EN: Efficient Farming IV -->
+  <AdvGrowingIV.label>Efficient Farming IV</AdvGrowingIV.label>
+  <!-- EN: Plant work speed increased by a further 12.5%, and harvest yield chance increased by a further 5%. -->
+  <AdvGrowingIV.description>Plant work speed increased by a further 12.5%, and harvest yield chance increased by a further 5%.</AdvGrowingIV.description>
+  <!-- EN: Harvest Yield (Repeatable) -->
+  <AdvHarvestR.label>Harvest Yield (Repeatable)</AdvHarvestR.label>
+  <!-- EN: Every time you research this, the plant harvest yield will be improved by 1%. This research is repeatable, and will increase in cost by 20% every time you finish it for balance. -->
+  <AdvHarvestR.description>Every time you research this, the plant harvest yield will be improved by 1%. This research is repeatable, and will increase in cost by 20% every time you finish it for balance.</AdvHarvestR.description>
+</LanguageData>

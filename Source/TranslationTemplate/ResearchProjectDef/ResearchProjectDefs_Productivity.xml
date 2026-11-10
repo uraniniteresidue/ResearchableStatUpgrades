@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Productivity I -->
+  <ProductivityI.label>Productivity I</ProductivityI.label>
+  <!-- EN: There are quite a few things a colony can do to improve their productivity. Improves global work speed by 5%. -->
+  <ProductivityI.description>There are quite a few things a colony can do to improve their productivity. Improves global work speed by 5%.</ProductivityI.description>
+  <!-- EN: Productivity II -->
+  <ProductivityII.label>Productivity II</ProductivityII.label>
+  <!-- EN: Improves global work speed by a further 5%. -->
+  <ProductivityII.description>Improves global work speed by a further 5%.</ProductivityII.description>
+  <!-- EN: Productivity III -->
+  <ProductivityIII.label>Productivity III</ProductivityIII.label>
+  <!-- EN: Improves global work speed by a further 10%, and move speed by 5%. -->
+  <ProductivityIII.description>Improves global work speed by a further 10%, and move speed by 5%.</ProductivityIII.description>
+  <!-- EN: Productivity IV -->
+  <ProductivityIV.label>Productivity IV</ProductivityIV.label>
+  <!-- EN: Improves global work speed by a further 10%, and move speed by 10%. -->
+  <ProductivityIV.description>Improves global work speed by a further 10%, and move speed by 10%.</ProductivityIV.description>
+  <!-- EN: Productivity (Repeatable) -->
+  <ProductivityRepeatable.label>Productivity (Repeatable)</ProductivityRepeatable.label>
+  <!-- EN: Every time you research this, the global work speed factor will be improved by 1%, and move speed by 1%. This research is repeatable, and will increase in cost by 20% every time you finish it for balance. -->
+  <ProductivityRepeatable.description>Every time you research this, the global work speed factor will be improved by 1%, and move speed by 1%. This research is repeatable, and will increase in cost by 20% every time you finish it for balance.</ProductivityRepeatable.description>
+  <!-- EN: Productivity V -->
+  <ProductivityV.label>Productivity V</ProductivityV.label>
+  <!-- EN: Improves global work speed by a further 10%, and move speed by 10%. -->
+  <ProductivityV.description>Improves global work speed by a further 10%, and move speed by 10%.</ProductivityV.description>
+</LanguageData>

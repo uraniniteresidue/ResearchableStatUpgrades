@@ -1,58 +1,64 @@
-# Researchable Stat Upgrades (Continued)
+# GitHub Copilot Instructions for Researchable Stat Upgrades (Continued) Mod
 
 ## Mod Overview and Purpose
-
-The "Researchable Stat Upgrades (Continued)" mod is an update and reupload of the original "Researchable Stat Upgrades" by various authors. This mod introduces a system in RimWorld where players can unlock stat upgrades through research. Not only does this enhance the base game’s research mechanic, but it also provides a more in-depth and strategic layering to gameplay, allowing players to tailor their colony's development through research choices. It is compatible with RimWorld version 1.4 and integrates XML extensions for functionality.
+The Researchable Stat Upgrades (Continued) mod is an update and continuation of the original Researchable Stat Upgrades mod, which adds stat upgrades that can be researched in the game RimWorld. The mod is designed to enhance player experience by allowing them to research and improve various stats that affect their colony's performance.
 
 ## Key Features and Systems
+### Researchable Stat Upgrades
+- **TIERED**: Stats such as mining, growing, building, animals, productivity, combat, and medical research can be researched to improve related abilities.
+- **SINGLE**: Individual stat upgrades like nutrient resynthesis, gun turret cooldown, nutrient flavoring, psychology, scanner efficiency, and meat cut charts are available for research.
 
-- **Tiered Researchable Stats:** 
-  - **Mining:** Enhanced mining speed with nostalgia from Alpha 12 Pneumatic Picks research.
-  - **Growing:** Increases harvest speed and success rate.
-  - **Building:** Boosts construction speed and success rate.
-  - **Animals:** Improves animal gathering speed and chance.
-  - **Productivity:** Enhances movement speed and global work speed with repeatable configurations.
-  - **Combat:** Upgraded combat stats courtesy of Swenzi.
-  - **Medical:** Improved medical operation speed, quality, and success rate, contributed by KingSihv.
+### Mod Configuration
+- The mod includes a configuration menu to allow players to customize certain aspects of the mod.
 
-- **Single Researchable Stats:**
-  - **Nutrient Resynthesis:** Reduces resource consumption by nutrient paste dispenser.
-  - **Gun Turret Cooldown:** Increases burst shots for gun turrets from 3 to 4.
-  - **Nutrient Flavoring:** Lowers mood debuff from nutrient paste meals.
-  - **Psychology:** Enhances prisoner recruitment chance.
-  - **Scanner Efficiency:** Reduces time for long-range mineral scanner actions.
-  - **Meat Cut Charts:** Increases meat yield per animal.
+### Compatibility
+- The mod is compatible with the Better Ground Penetrating Scanners mod and has improved performance in version 1.4.
 
 ## Coding Patterns and Conventions
+### General Guidelines
+- Use meaningful variable and method names to improve code readability.
+- Follow the RimWorld coding conventions, which include proper use of namespaces, classes, and methods.
+- Ensure that all code adheres to the SOLID principles for better maintainability and scalability.
 
-- **Naming Conventions:** Classes and methods follow PascalCase. Interface implementations use the `IRegisterable` naming convention. Internal/private methods and variables follow camelCase.
-- **Code Structure:** Modular class structure, where shared functionality is encapsulated in base classes and modules.
-- **Documentation:** Inline comments and summaries for class methods and properties are encouraged but not always present.
-- **Exception Management:** Basic try/catch/finally patterns should be used to manage exceptions within performance-sensitive areas.
+### XML Integration
+- XML files are used to define various aspects of the mod, such as research projects, history events, and mod settings.
+- Ensure that XML files are well-structured and adhere to the RimWorld XML schema.
 
-## XML Integration
+### Harmony Patching
+- Use Harmony patching to modify the behavior of existing RimWorld methods without directly altering the game's source code.
+- Follow best practices for Harmony patching, such as using prefixes, postfixes, and transpilers to inject code at specific points in the method execution.
 
-- **DefModExtensions:** The mod utilizes `ModExtension_ResearchScaleable` and its derivatives like `ModExtension_BaseBonus`, and `ModExtension_CompoundBonus` to define data extensibility for XML files.
-- **Stat Definitions and Research Dependencies:** The mod integrates with RimWorld's XML stat definitions and dependencies, enabling modifications of building properties, comp properties, ingestible properties, and verb properties through a research-dependent mechanism.
+## Suggestions for Copilot
+### XML Integration
+- When working with XML files, ensure that the generated code adheres to the RimWorld XML schema.
+- Provide examples of XML files for different types of definitions, such as research projects, history events, and mod settings.
 
-## Harmony Patching
+### Harmony Patching
+- Provide examples of Harmony patches that modify existing RimWorld methods.
+- Ensure that the generated code is well-documented and follows best practices for Harmony patching.
 
-- **Harmony Patching:** The mod uses Harmony as its detouring API to alter base game methods. The `Patch.cs` file likely contains centralized patching for altering game mechanics in response to the new researchable stat upgrades.
-- **Considerations:** Ensure harmony patches target methods responsibly and cleanly, enabling compatibility with other mods and updates to RimWorld.
+### C# Code Generation
+- Provide examples of C# code for different aspects of the mod, such as registering research projects, editing ingestible properties, and modifying verb properties.
+- Ensure that the generated code adheres to the RimWorld coding conventions and follows best practices for maintainability and scalability.
 
-## Suggestions for GitHub Copilot
+### Mod Configuration
+- Provide examples of code for creating and managing the mod configuration menu.
+- Ensure that the generated code allows players to customize various aspects of the mod.
 
-1. **Class Decomposition:** As Copilot recognizes frequently accessed classes like `ResearchMod_Repeatable`, suggest method overrides for easy expansion.
-2. **Harmony Patch Suggestions:** Provide intelligent pattern matches for common patching patterns or frequently used detour tasks.
-3. **XML Configuration Recommendations:** Offer templates for integrating new XML elements corresponding to potential research upgrades.
-4. **Debugging Utility Code:** Enhance debugging capacities, such as methods to load or verify XML definitions at runtime.
-5. **Performance Improvements:** Suggest refactoring locations for optimization like loop unrolling for performance-sensitive logic in Harmony patches.
+By following these guidelines and suggestions, developers can effectively utilize GitHub Copilot to enhance the development of the Researchable Stat Upgrades (Continued) mod for RimWorld.
 
-### Contributor Tips
-
-- For bug reports, please include comprehensive details via HugsLib or Player.log.
-- Suggestions for feature enhancements or ideas are welcome. Consider the research tree's layout and balance implications.
-- Join discussions on GitHub or the associated Discord channel to share insights or request guidance on code complexities.
+## Project Solution Guidelines
+- Relevant mod XML files are included as Solution Items under the solution folder named XML, these can be read and modified from within the solution.
+- Use these in-solution XML files as the primary files for reference and modification.
+- The `.github/copilot-instructions.md` file is included in the solution under the `.github` solution folder, so it should be read/modified from within the solution instead of using paths outside the solution. Update this file once only, as it and the parent-path solution reference point to the same file in this workspace.
+- When making functional changes in this mod, ensure the documented features stay in sync with implementation; use the in-solution `.github` copy as the primary file.
+- In the solution is also a project called Assembly-CSharp, containing a read-only version of the decompiled game source, for reference and debugging purposes.
+- For any new documentation, update this copilot-instructions.md file rather than creating separate documentation files.
 
 
-This `.github/copilot-instructions.md` file provides a comprehensive overview, useful for understanding the mod structure and facilitating contribution through coding patterns, XML integration, and Harmony patching insights.
+## Hard rules (must follow)
+- Do NOT run commands that modify the repo (no git commit, git apply, dotnet format) unless explicitly asked.
+- Prefer minimal reads: read only the smallest code region needed (around the suspicious lines).
+- When mentioning SonarQube issues, automatically use the SonarQube MCP service to fetch and address issues instead of making inferred fixes without querying SonarQube first.
+- When mentioning the rimworld log, automatically use the Rimworld MCP service to fetch the log.
+

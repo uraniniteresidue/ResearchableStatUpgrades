@@ -22,9 +22,6 @@ public class ResearchMod_SetResearchToZero : ResearchMod
             return;
         }
 
-        if (dictionary != null)
-        {
-            dictionary[def] = 0f;
-        }
+        dictionary?[def] = 0f;
     }
 }

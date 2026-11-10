@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Animals I -->
+  <AnimalsI.label>Animals I</AnimalsI.label>
+  <!-- EN: Animal gather speed increased, animal gather yield chance also increased. -->
+  <AnimalsI.description>Animal gather speed increased, animal gather yield chance also increased.</AnimalsI.description>
+  <!-- EN: Animals II -->
+  <AnimalsII.label>Animals II</AnimalsII.label>
+  <!-- EN: Animal gather speed increased, animal gather yield chance also increased. -->
+  <AnimalsII.description>Animal gather speed increased, animal gather yield chance also increased.</AnimalsII.description>
+  <!-- EN: Construction I -->
+  <ConstructionI.label>Construction I</ConstructionI.label>
+  <!-- EN: Increases construction speed by 5%. -->
+  <ConstructionI.description>Increases construction speed by 5%.</ConstructionI.description>
+  <!-- EN: Construction II -->
+  <ConstructionII.label>Construction II</ConstructionII.label>
+  <!-- EN: Construction speed increased, and 5% increase in construction success chance. -->
+  <ConstructionII.description>Construction speed increased, and 5% increase in construction success chance.</ConstructionII.description>
+</LanguageData>

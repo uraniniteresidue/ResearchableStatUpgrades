@@ -6,4 +6,35 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="Researchable Stat Upgrades Rewrite/Researchable Stat Upgrades.csproj" />
+  <Folder Name="/XML/1.7/Defs/">
+    <File Path="../1.7/Defs/HistoryEventDefs.xml" />
+    <File Path="../1.7/Defs/ModSettings.xml" />
+    <File Path="../1.7/Defs/ResearchProjectDefs_Building_Animals.xml" />
+    <File Path="../1.7/Defs/ResearchProjectDefs_Growing.xml" />
+    <File Path="../1.7/Defs/ResearchProjectDefs_Medical_Combat.xml" />
+    <File Path="../1.7/Defs/ResearchProjectDefs_Mining.xml" />
+    <File Path="../1.7/Defs/ResearchProjectDefs_Misc.xml" />
+    <File Path="../1.7/Defs/ResearchProjectDefs_NoPatches_StackLimit.xml" />
+    <File Path="../1.7/Defs/ResearchProjectDefs_NoPatches.xml" />
+    <File Path="../1.7/Defs/ResearchProjectDefs_Productivity.xml" />
+    <File Path="../1.7/Defs/ThoughtDefs.xml" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/">
+    <File Path="../1.7/Patches/Patches_Building_Animals.xml" />
+    <File Path="../1.7/Patches/Patches_Combat.xml" />
+    <File Path="../1.7/Patches/Patches_Growing.xml" />
+    <File Path="../1.7/Patches/Patches_Medical.xml" />
+    <File Path="../1.7/Patches/Patches_Mining.xml" />
+    <File Path="../1.7/Patches/Patches_Misc.xml" />
+    <File Path="../1.7/Patches/Patches_ModCompat.xml" />
+    <File Path="../1.7/Patches/Patches_ModSettings.xml" />
+    <File Path="../1.7/Patches/Patches_Precepts.xml" />
+    <File Path="../1.7/Patches/Patches_Productivity.xml" />
+  </Folder>
+  <Folder Name="/XML/Languages/English/Keyed/">
+    <File Path="../Languages/English/Keyed/AllKeyed.xml" />
+  </Folder>
 </Solution>

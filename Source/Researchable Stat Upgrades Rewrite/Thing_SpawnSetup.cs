@@ -104,7 +104,7 @@ internal static class Thing_SpawnSetup
         }
     }
 
-    public static CodeInstruction AddLabel(this CodeInstruction instr, params Label[] ls)
+    private static CodeInstruction AddLabel(this CodeInstruction instr, params Label[] ls)
     {
         instr.labels.AddRange(ls);
         return instr;

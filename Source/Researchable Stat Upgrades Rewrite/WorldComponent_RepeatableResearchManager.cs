@@ -20,12 +20,10 @@ public class WorldComponent_RepeatableResearchManager : WorldComponent
 
     private void ResetResearchedFactor()
     {
-        foreach (var researchProjectDef in DefDatabase<ResearchProjectDef>.AllDefs)
+        foreach (var researchProjectDef in DefDatabase<ResearchProjectDef>.AllDefs.Where(def =>
+                     def.IsRepeatableResearch()))
         {
-            if (researchProjectDef.IsRepeatableResearch())
-            {
-                researchedFactor.Add(researchProjectDef, 0);
-            }
+            researchedFactor.Add(researchProjectDef, 0);
         }
     }
 

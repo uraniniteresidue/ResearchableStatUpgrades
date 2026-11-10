@@ -43,9 +43,9 @@ public class StatPart_ResearchDependent : StatPart
             return false;
         }
 
-        var isClaimable = def.building.claimable;
+        var isClaimable = def.building is { claimable: true };
         var isPlayerAcquireable = def.PlayerAcquirable;
-        var isTerrain = def.building.naturalTerrain != null || def.building.mineableThing != null;
+        var isTerrain = def.building?.naturalTerrain != null || def.building?.mineableThing != null;
         var isPlant = def.IsPlant;
 
         return (isClaimable || isPlayerAcquireable) && !(isTerrain || isPlant);
@@ -60,7 +60,7 @@ public class StatPart_ResearchDependent : StatPart
         }
 
         var applyingToNonHumanlike = researchFactor.applyToNonHumanlike;
-        var isHumanlike = req.Thing.def.race.Humanlike;
+        var isHumanlike = req.Thing.def.race is { Humanlike: true };
 
         return applyingToNonHumanlike || isHumanlike;
     }

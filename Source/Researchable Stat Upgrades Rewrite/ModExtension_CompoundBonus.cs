@@ -9,7 +9,7 @@ public class ModExtension_CompoundBonus : ModExtension_ResearchScaleable
     private readonly float factor = 1f;
     private float originalBaseCost = -1f;
 
-    public override void ResolveCost(ref ResearchProjectDef def, int localFactor)
+    public override void ResolveCost(ref ResearchProjectDef def, int factor)
     {
         if (SettingsManager.GetSetting("SSResearchableStatUpgrades", "repeatables_are_repeatable") != "True")
         {
@@ -21,6 +21,6 @@ public class ModExtension_CompoundBonus : ModExtension_ResearchScaleable
             originalBaseCost = def.baseCost;
         }
 
-        def.baseCost = originalBaseCost * (float)Math.Pow(factor, (float)localFactor);
+        def.baseCost = originalBaseCost * (float)Math.Pow(this.factor, (float)factor);
     }
 }

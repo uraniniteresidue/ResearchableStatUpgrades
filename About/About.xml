@@ -8,6 +8,7 @@
     <li>1.4</li>
     <li>1.5</li>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <modDependencies>
     <li>
@@ -28,34 +29,21 @@
     <li>imranfish.xmlextensions</li>
     <li>kikohi.BetterGroundPenetratingScanner</li>
   </loadAfter>
-  <description>[img]https://i.postimg.cc/1X4HT06h/Info.png[/img]
+  <description>[img]https://img.litet.net/logos/Info.png[/img]
 Update of Spdskatr,firefoxpdm,Mlie,kd8lvts mod https://steamcommunity.com/sharedfiles/filedetails/?id=2597460077
 
-[img]https://i.postimg.cc/8csH3dWV/Notice.png[/img]
+[img]https://img.litet.net/logos/Notice.png[/img]
 
 [table]
-    [tr][td][url=https://discord.gg/h5TY6DA][img]https://i.postimg.cc/T1h9SjbF/Discord.png[/img][/url][/td] [td][url=https://github.com/emipa606/ResearchableStatUpgrades][img]https://i.postimg.cc/fykKF7X4/Github.png[/img][/url][/td]
+    [tr][td][url=https://discord.gg/h5TY6DA][img]https://img.litet.net/logos/Discord.png[/img][/url][/td] [td][url=https://github.com/emipa606/ResearchableStatUpgrades][img]https://img.litet.net/logos/Github.png[/img][/url][/td]
     [/tr]
     [tr]
-        [td][img]https://i.postimg.cc/MHXD40RW/Safe-To-Add.png[/img][/td]
-        [td][img]https://i.postimg.cc/brdTM0bP/Remove-May-Work.png[/img][/td]
+        [td][img]https://img.litet.net/logos/SafeToAdd.png[/img][/td]
+        [td][img]https://img.litet.net/logos/RemoveMayWork.png[/img][/td]
     [/tr]
 [/table]
 	
-[img]https://i.postimg.cc/hvhrw8xB/Original-Description.png[/img]
-[h1]Announcement: 1.6 and the future of my projects[/h1]
-As y'all know, I haven't had a ton of time or motivation to work on my mods. Math is a mess of my fixes on top of Duck's old code, RSU:R has always been pretty janky, and No Caves... well NC is fine, actually. No real complaints there.
-
-[h2][b]As of 1.6, I'm dropping active support for my mods.[/b][/h2]
-
-This is mostly a time thing; life is busy around here, and while I'm at least able to hop on my PC and play games semi-regularly, I just don't have the gusto to dig in to buggy messes like I used to haha.
-
-I give full permission to anyone brave enough to pick up where I left off to do so - in fact, if you need me to explain anything in the code, just poke me on Discord and I'll do my best.
-
-Maybe one day in the future I'll completely rewrite Math from the ground up, but RSU:R is a nightmare to work on, having now gone through four maintainers, by my count. No Caves, at least, should work in any version, regardless of base-game changes, unless Ludeon decide to completely refactor map generation.
-
-Thanks for using my jank all this time, y'all! I appreciate your endless patience with me, and I apologize for not paying it back in the end 3
--Kd
+[img]https://img.litet.net/logos/OriginalDescription.png[/img]
 
 [h2]Reupload/Rewrite of SS Researchable Stat Upgrades for 1.4[/h2]
 
@@ -114,7 +102,7 @@ Meat Cut Charts: (Courtesy of KingSihv) more meat yield per animal
 4. Where would it go in the research tree?
 5. That tree is getting rather full, which means short but sweet researches probably have a higher chance of getting in!
 
-[img]https://i.postimg.cc/x8qR7GH9/Reporting-Issues.png[/img]
+[img]https://img.litet.net/logos/ReportingIssues.png[/img]
 [list]
 [*] See if the error persists if you just have this mod and its requirements active.
 [*] If not, try adding your other mods until it happens again.
@@ -123,6 +111,8 @@ Meat Cut Charts: (Courtesy of KingSihv) more meat yield per animal
 [*] Do not report errors by making a discussion-thread, I get no notification of that.
 [*] If you have the solution for a problem, please post it to the GitHub repository.
 [*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
-[/list]</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.1</modVersion>
+[/list] 
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3585148922][img]https://img.shields.io/github/v/release/emipa606/ResearchableStatUpgrades?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | researchable stats, stat upgrades</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
 </ModMetaData>

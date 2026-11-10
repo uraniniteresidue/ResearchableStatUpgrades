@@ -17,7 +17,7 @@ public class ResearchMod_EditCompProperties : ResearchMod_SingleRegisterable
         var compProperties = def.comps.Find(c => c.GetType() == type || c.GetType().IsSubclassOf(type));
         if (compProperties == null)
         {
-            Log.Error("CompProperties type " + type.FullName + " was not found.");
+            Log.Error($"CompProperties type {type.FullName} was not found.");
         }
         else
         {

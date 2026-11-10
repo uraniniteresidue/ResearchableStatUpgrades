@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: combat I -->
+  <CombatI.label>combat I</CombatI.label>
+  <!-- EN: Improves combat accuracy. Shooters' accuracy is increased by 5%, and melee hit and dodge chance both increased by 5%. -->
+  <CombatI.description>Improves combat accuracy. Shooters' accuracy is increased by 5%, and melee hit and dodge chance both increased by 5%.</CombatI.description>
+  <!-- EN: combat II -->
+  <CombatII.label>combat II</CombatII.label>
+  <!-- EN: Improves combat agility. Aiming delay factor is decreased by 5%, and melee hit and dodge chance both further increased by 5%. -->
+  <CombatII.description>Improves combat agility. Aiming delay factor is decreased by 5%, and melee hit and dodge chance both further increased by 5%.</CombatII.description>
+  <!-- EN: Medical I -->
+  <MedicalI.label>Medical I</MedicalI.label>
+  <!-- EN: Medical operation and tend speed increased by 5%. Medical tend quality and success chance also increased by 2.5%. -->
+  <MedicalI.description>Medical operation and tend speed increased by 5%. Medical tend quality and success chance also increased by 2.5%.</MedicalI.description>
+  <!-- EN: Medical II -->
+  <MedicalII.label>Medical II</MedicalII.label>
+  <!-- EN: Medical operation and tend speed increased by 7.5%. Medical tend quality and success chance also increased by 5%. -->
+  <MedicalII.description>Medical operation and tend speed increased by 7.5%. Medical tend quality and success chance also increased by 5%.</MedicalII.description>
+</LanguageData>
