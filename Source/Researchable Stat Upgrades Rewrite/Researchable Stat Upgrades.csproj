@@ -17,10 +17,17 @@
       <Version>3.0.0-rc.5</Version>
       <ExcludeAssets>runtime</ExcludeAssets>
     </PackageReference>
-    <Reference Include="XMLExtensions">
-      <HintPath>..\..\..\..\..\..\workshop\content\294100\2574315206\1.7\Assemblies\XmlExtensions.dll</HintPath>
-      <CopyLocal>False</CopyLocal>
-      <Private>false</Private>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>..\..\..\..\..\steam\steamapps\common\RimWorld\Assembly-CSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityStubs">
+      <HintPath>..\..\..\..\..\steam\steamapps\common\RimWorld\UnityStubs.dll</HintPath>
+    </Reference>
+    <Reference Include="Waylith">
+      <HintPath>..\..\..\..\..\steam\steamapps\common\RimWorld\Waylith.dll</HintPath>
+    </Reference>
+    <Reference Include="XmlExtensions">
+      <HintPath>..\..\1.7\Assemblies\XmlExtensions.dll</HintPath>
     </Reference>
   </ItemGroup>
 <Target Name="KillRimWorld" BeforeTargets="Clean;Build"><Exec Command="taskkill.exe /F /IM RimWorld.exe /T &gt;nul 2&gt;&amp;1" IgnoreExitCode="true" /></Target></Project>

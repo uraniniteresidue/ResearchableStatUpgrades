@@ -15,6 +15,9 @@ public class ResearchMod_SetResearchToZero : ResearchMod
         var dictionary = (Dictionary<ResearchProjectDef, float>)typeof(ResearchManager)
             .GetField("progress", BindingFlags.Instance | BindingFlags.NonPublic)
             ?.GetValue(Find.ResearchManager);
+        var dictionaryA = (Dictionary<ResearchProjectDef, float>)typeof(ResearchManager)
+            .GetField("anomalyKnowledge", BindingFlags.Instance | BindingFlags.NonPublic)
+            ?.GetValue(Find.ResearchManager);
         def ??= Find.ResearchManager.GetProject();
 
         if (SettingsManager.GetSetting("SSResearchableStatUpgrades", "repeatables_are_repeatable") != "True")
@@ -23,5 +26,6 @@ public class ResearchMod_SetResearchToZero : ResearchMod
         }
 
         dictionary?[def] = 0f;
+        dictionaryA?[def] = 0f;
     }
 }

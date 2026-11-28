@@ -91,9 +91,8 @@ public class StatPart_ResearchDependent : StatPart
             }
         }
 
-        for (var j = 0; j < repeatables.Count; j++)
+        foreach (var researchFactor2 in repeatables)
         {
-            var researchFactor2 = repeatables[j];
             if (!ValidPawn(req, researchFactor2) && hasRace)
             {
                 continue;
@@ -105,7 +104,7 @@ public class StatPart_ResearchDependent : StatPart
             }
 
             var factorFor = RSUUtil.RepeatableResearchManager.GetFactorFor(researchFactor2.def);
-            for (j = 0; j < factorFor; j++)
+            for (int j = 0; j < factorFor; j++)
             {
                 val *= researchFactor2.factor;
             }
